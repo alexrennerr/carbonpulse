@@ -1,0 +1,57 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>carbonpulse</id>
+    <name>Carbon Pulse Theme for JetBrains IDEs</name>
+    <vendor>Alex Renner</vendor>
+    <category>UI</category>
+    <idea-version since-build="142"/>
+
+    <description><![CDATA[
+<b>Carbon Pulse – A Refined Dark Theme for JetBrains IDEs</b>
+
+Carbon Pulse delivers a bold, focused dark experience crafted for developers who want visual clarity without harsh contrasts. Designed with elegance and performance in mind, it's perfect for long coding sessions with reduced eye strain.
+
+🎨 <b>Why Choose Carbon Pulse?</b>
+• <b>Refined Dark Tones:</b> Carbon-inspired palette with balanced contrast for optimal focus
+• <b>Clean & Professional:</b> No unnecessary frills — just sleek design and smooth readability
+• <b>Smart Syntax Support:</b> Tuned highlighting for Java, Python, JavaScript, Kotlin, HTML, CSS, and more
+• <b>Plug & Play:</b> No extra setup — install, select, and start coding
+• <b>Comprehensive Theme Coverage:</b> Editors, menus, panels, and popups all match the Carbon Pulse aesthetic
+
+💡 <b>Perfect For:</b>
+• Night owls and dark theme enthusiasts
+• Professionals and students alike
+• Developers who value focus and minimalism
+• Anyone seeking a high-quality, distraction-free environment
+
+<b>Installation:</b> Install via JetBrains Marketplace. Activate via:
+Settings → Appearance & Behavior → Appearance → Theme
+
+<b>Compatibility:</b> IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, CLion, GoLand, Rider, Android Studio, RubyMine, DataGrip, and all JetBrains IDEs.
+]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider
+                id="CarbonPulse"
+                path="/CarbonPulse.json"/>
+
+        <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity"/>
+    </extensions>
+
+
+    <change-notes><![CDATA[
+🎉 <b>Initial Release v1.0.0</b>
+
+✨ <b>New Features:</b>
+• Sleek carbon-inspired dark theme
+• Enhanced syntax highlighting for multiple languages
+• Seamless integration across JetBrains IDEs
+• Lightweight and performance-optimized
+• Just install and code — no setup required
+
+Thank you for choosing Carbon Pulse — stay sharp, stay focused!
+]]></change-notes>
+
+</idea-plugin>

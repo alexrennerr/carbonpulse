@@ -1,0 +1,23 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+  <version>1.0.0</version>
+  <id>carbonpulse</id>
+  <name>Carbon Pulse</name>
+  <vendor>Alex Renner</vendor>
+  <category>UI</category>
+  <idea-version since-build="242" until-build="252.*" />
+  <description><![CDATA[<p><strong>Carbon Pulse</strong> is a sleek and modern dark theme for JetBrains IDEs. Designed for developers who prefer a refined, high-contrast look with smooth color transitions, this theme helps keep your focus sharp and your workspace elegant.</p>
+
+<p><strong>Features:</strong></p>
+<ul><li>Polished dark aesthetic with carbon-inspired tones</li><li>Carefully tuned syntax highlighting for clarity and readability</li><li>Smooth contrast levels for comfortable long-term use</li><li>Fully compatible with all major JetBrains IDEs</li><li>Easily customizable through JetBrains appearance settings</li></ul>
+
+<p><strong>Compatible with:</strong> IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, and all JetBrains IDEs</p>]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="CarbonPulse" path="/CarbonPulse.json" />
+    <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity" />
+  </extensions>
+  <change-notes><![CDATA[<h3>Added</h3>
+
+<ul><li>Core Carbon Pulse theme functionality</li><li>Integrated theme selection menu</li><li>Full editor and syntax color configuration</li></ul>]]></change-notes>
+</idea-plugin>
