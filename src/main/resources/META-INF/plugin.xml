@@ -1,13 +1,13 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>carbonpulse</id>
-    <name>Carbon Pulse Theme for JetBrains IDEs</name>
+    <name>Carbon Pulse Theme for alexrennerr IDEs</name>
     <vendor>Alex Renner</vendor>
     <category>UI</category>
     <idea-version since-build="142"/>
 
     <description><![CDATA[
-<b>Carbon Pulse – A Refined Dark Theme for JetBrains IDEs</b>
+<b>Carbon Pulse – A Refined Dark Theme for alexrennerr IDEs</b>
 
 Carbon Pulse delivers a bold, focused dark experience crafted for developers who want visual clarity without harsh contrasts. Designed with elegance and performance in mind, it's perfect for long coding sessions with reduced eye strain.
 
@@ -24,10 +24,10 @@ Carbon Pulse delivers a bold, focused dark experience crafted for developers who
 • Developers who value focus and minimalism
 • Anyone seeking a high-quality, distraction-free environment
 
-<b>Installation:</b> Install via JetBrains Marketplace. Activate via:
+<b>Installation:</b> Install via alexrennerr Marketplace. Activate via:
 Settings → Appearance & Behavior → Appearance → Theme
 
-<b>Compatibility:</b> IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, CLion, GoLand, Rider, Android Studio, RubyMine, DataGrip, and all JetBrains IDEs.
+<b>Compatibility:</b> IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, CLion, GoLand, Rider, Android Studio, RubyMine, DataGrip, and all alexrennerr IDEs.
 ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
@@ -37,7 +37,7 @@ Settings → Appearance & Behavior → Appearance → Theme
                 id="CarbonPulse"
                 path="/CarbonPulse.json"/>
 
-        <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity"/>
+        <postStartupActivity implementation="com.github.alexrennerr.carbonpulse.startup.MyProjectActivity"/>
     </extensions>
 
 
@@ -47,7 +47,7 @@ Settings → Appearance & Behavior → Appearance → Theme
 ✨ <b>New Features:</b>
 • Sleek carbon-inspired dark theme
 • Enhanced syntax highlighting for multiple languages
-• Seamless integration across JetBrains IDEs
+• Seamless integration across alexrennerr IDEs
 • Lightweight and performance-optimized
 • Just install and code — no setup required
 

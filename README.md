@@ -1,41 +1,51 @@
-# Carbon Pulse Theme
+# carbonpulse
+
+![Build](https://github.com/alexrennerr/carbonpulse/workflows/Build/badge.svg)
+[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
+
+## Template ToDo list
+- [x] Create a new [IntelliJ Platform Plugin Template][template] project.
+- [ ] Get familiar with the [template documentation][template].
+- [ ] Adjust the [pluginGroup](./gradle.properties) and [pluginName](./gradle.properties), as well as the [id](./src/main/resources/META-INF/plugin.xml) and [sources package](./src/main/kotlin).
+- [ ] Adjust the plugin description in `README` (see [Tips][docs:plugin-description])
+- [ ] Review the [Legal Agreements](https://plugins.jetbrains.com/docs/marketplace/legal-agreements.html?from=IJPluginTemplate).
+- [ ] [Publish a plugin manually](https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html?from=IJPluginTemplate) for the first time.
+- [ ] Set the `MARKETPLACE_ID` in the above README badges. You can obtain it once the plugin is published to JetBrains Marketplace.
+- [ ] Set the [Plugin Signing](https://plugins.jetbrains.com/docs/intellij/plugin-signing.html?from=IJPluginTemplate) related [secrets](https://github.com/JetBrains/intellij-platform-plugin-template#environment-variables).
+- [ ] Set the [Deployment Token](https://plugins.jetbrains.com/docs/marketplace/plugin-upload.html?from=IJPluginTemplate).
+- [ ] Click the <kbd>Watch</kbd> button on the top of the [IntelliJ Platform Plugin Template][template] to be notified about releases containing new features and fixes.
 
 <!-- Plugin description -->
-**Carbon Pulse** is a sleek and modern dark theme for JetBrains IDEs. Designed for developers who prefer a refined, high-contrast look with smooth color transitions, this theme helps keep your focus sharp and your workspace elegant.
+This Fancy IntelliJ Platform Plugin is going to be your implementation of the brilliant ideas that you have.
 
-**Features:**
-- Polished dark aesthetic with carbon-inspired tones
-- Carefully tuned syntax highlighting for clarity and readability
-- Smooth contrast levels for comfortable long-term use
-- Fully compatible with all major JetBrains IDEs
-- Easily customizable through JetBrains appearance settings
+This specific section is a source for the [plugin.xml](/src/main/resources/META-INF/plugin.xml) file which will be extracted by the [Gradle](/build.gradle.kts) during the build process.
 
-**Compatible with:** IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, and all JetBrains IDEs
+To keep everything working, do not remove `<!-- ... -->` sections. 
 <!-- Plugin description end -->
 
 ## Installation
 
-1. Open your JetBrains IDE
-2. Navigate to **File → Settings → Plugins**
-3. Search for `"Carbon Pulse"`
-4. Click **Install** and restart the IDE
+- Using the IDE built-in plugin system:
+  
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "carbonpulse"</kbd> >
+  <kbd>Install</kbd>
+  
+- Using JetBrains Marketplace:
 
-## Quick Start
+  Go to [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID) and install it by clicking the <kbd>Install to ...</kbd> button in case your IDE is running.
 
-After installing:
-- Go to **Settings → Appearance & Behavior → Appearance**
-- Select **Carbon Pulse** from the theme list
-- Click **Apply** to enable
+  You can also download the [latest release](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID/versions) from JetBrains Marketplace and install it manually using
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
-## Requirements
+- Manually:
 
-- IntelliJ Platform 2024.2 or later
-- Java 11+
+  Download the [latest release](https://github.com/alexrennerr/carbonpulse/releases/latest) and install it manually using
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
-## Support
-
-For issues, suggestions, or contributions, please open a ticket on the plugin’s issue tracker.
 
 ---
+Plugin based on the [IntelliJ Platform Plugin Template][template].
 
-*Developed by Alex Renner*
+[template]: https://github.com/JetBrains/intellij-platform-plugin-template
+[docs:plugin-description]: https://plugins.jetbrains.com/docs/intellij/plugin-user-experience.html#plugin-description-and-presentation
